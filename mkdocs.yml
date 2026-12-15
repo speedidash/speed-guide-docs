@@ -1,0 +1,8 @@
+site_name: Speed Guide
+site_description: Practical guides to measuring and understanding speed, from SpeediDash.
+site_url: https://speed-guide.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Everyday speeds: everyday-speeds.md
